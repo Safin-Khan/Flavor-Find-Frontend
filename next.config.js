@@ -1,10 +1,5 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  // Enable App Router (required for Next.js 13)
-  experimental: {
-    appDir: true,
-  },
-  
   // Disable webpack caching to avoid Windows file system issues
   webpack: (config, { dev, isServer }) => {
     if (!dev && !isServer) {

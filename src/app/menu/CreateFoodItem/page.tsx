@@ -1,7 +1,7 @@
 'use client';
 import { getUserFromCookie } from '@/utility/token';
 import axios from 'axios';
-import Form from 'next/form';
+
 import { useRouter } from 'next/navigation';
 import React, { useEffect, useState } from 'react';
 import { useForm } from 'react-hook-form';
@@ -57,8 +57,7 @@ const CreateFoodItem = () => {
 
             {error && <p className="text-red-500 text-center">{error}</p>}
 
-            <Form
-                action={'/'}
+            <form
                 onSubmit={handleSubmit(onSubmit)}
                 className="space-y-4"
             >
@@ -105,7 +104,7 @@ const CreateFoodItem = () => {
                 >
                     {loading ? 'Creating...' : 'Create Food Item'}
                 </button>
-            </Form>
+            </form>
         </div>
     );
 };
